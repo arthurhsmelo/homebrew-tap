@@ -1,6 +1,6 @@
 cask "notes-bar" do
-  version "1.0.0"
-  sha256 "9f6bc2b3b1ec597e0a5fdcdf41ae104c3489776fbf30945a78841c805d5e8f52"
+  version "1.1.0"
+  sha256 "89a8980c10194fba1a1430b3832e1c16c2ec7081a0d46c751b66c577d1b01160"
 
   url "https://github.com/arthurhsmelo/notes-bar/releases/download/v#{version}/NotesBar-#{version}.zip"
   name "Notes Bar"
