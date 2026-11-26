@@ -7,8 +7,7 @@ cask "notes-bar" do
   desc "Minimal menu bar notes with a daily review"
   homepage "https://github.com/arthurhsmelo/notes-bar"
 
-  depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Notes Bar.app"
 
